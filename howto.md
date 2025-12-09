@@ -17,8 +17,6 @@ This guide explains how to extract and decode the memory contents from an Alfa R
 ### 1. Remove the N67 from the Car
 The N67 is located behind the cabin lights.
 
-![N67 location](images/n67_location.jpg)
-
 Use a flat-head screwdriver to pry open the unit at the notch on the right.
 Disconnect the lights and set them aside.
 Remove the two hex cap screws to drop the plastic frame.
