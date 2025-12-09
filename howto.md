@@ -1,5 +1,7 @@
 # How to Dump N67 Memory Contents
 
+![Code card](images/code_card.png)
+
 This guide explains how to extract and decode the memory contents from an Alfa Romeo N67 central locking receiver module, based on instructions from [theozaurus.com](http://theozaurus.com/projects/n67_hardware.html).
 
 ## Tools and Materials Needed
@@ -72,8 +74,6 @@ Reassemble the PCB into its case and reinstall the unit in the car.
 Reconnect all wiring and secure the frame and lights.
 
 To enter the unlock code:
-
-![Code card](images/code_card.png)
 
 1. Press and hold the receiver button (small hole next to LED) for ~2 seconds (LED flashes).
 2. Release the button; after ~2 seconds, the LED flashes once to prompt for the first digit.
